@@ -77,50 +77,42 @@ Dalam aplikasi ini, pengguna dapat menambahkan laporan kondisi lapangan berdasar
 | `assets/` | Folder yang menyimpan aset pendukung aplikasi |
 
 ## 7. Dokumentasi dan Demo
-### A. Tampilan Utama (UI)
-
-Tampilan awal aplikasi yang menampilkan halaman Laporan Kondisi Lapangan, ringkasan jumlah laporan berdasarkan status, serta formulir untuk menambahkan laporan baru.
-
-<img width="720" height="1600" alt="image" src="https://github.com/user-attachments/assets/674a73c7-8830-4988-9e4e-a616d0768279" />
-
-### B. Create (Menambahkan Data)
+### A. Create (Menambahkan Data)
 
 Proses penambahan laporan kondisi lapangan. Pengguna dapat mengisi nama lokasi atau titik pantau, memilih status kondisi lapangan, serta menambahkan catatan atau deskripsi sebelum menyimpan laporan.
 
-<!-- Tambahkan screenshot proses Create di sini -->
+<img width="350" height="778" alt="image" src="https://github.com/user-attachments/assets/51b742f1-cee3-4fb8-a7a3-02b115d055ea" />
+<img width="350" height="778" alt="image" src="https://github.com/user-attachments/assets/95f69fe6-205d-4532-afda-69b14b5dc6f2" />
 
-### C. Read (Menampilkan Data)
+### B. Read (Menampilkan Data)
 
 Proses pengambilan dan penampilan seluruh data laporan yang telah tersimpan pada database SQLite. Setiap laporan menampilkan nama lokasi, status kondisi, tanggal laporan, serta deskripsi apabila tersedia.
 
-<!-- Tambahkan screenshot proses Read di sini -->
+<img width="350" height="778" alt="image" src="https://github.com/user-attachments/assets/e8726cd6-a1c4-4293-8096-adfb90ff0276" />
 
-### D. Update (Mengubah Data)
+### C. Update (Mengubah Data)
 
 Proses perubahan informasi laporan yang telah tersimpan. Pengguna dapat memilih laporan yang ingin diubah, memperbarui informasi lokasi, status kondisi, maupun deskripsi, kemudian menyimpan perubahan tersebut.
 
-<!-- Tambahkan screenshot proses Update di sini -->
+<img width="350" height="778" alt="image" src="https://github.com/user-attachments/assets/487e981c-5dee-4838-b9a8-52b2d84eaa00" />
+<img width="350" height="778" alt="image" src="https://github.com/user-attachments/assets/0a97072d-db16-4ba9-8e56-9f478648248e" />
+<img width="350" height="778" alt="image" src="https://github.com/user-attachments/assets/75dd4b95-2134-4bf5-a7a4-2d25e410483f" />
+<img width="350" height="778" alt="image" src="https://github.com/user-attachments/assets/1485e16d-8f97-4c17-9f2d-e60ef8dab617" />
 
-### E. Delete (Menghapus Data)
+### D. Delete (Menghapus Data)
 
 Proses penghapusan laporan kondisi lapangan yang sudah tidak diperlukan. Pengguna akan mendapatkan konfirmasi sebelum laporan dihapus dari database SQLite.
 
-<!-- Tambahkan screenshot proses Delete di sini -->
-
-### F. Integrasi SQLite
-
-Dokumentasi database SQLite yang digunakan sebagai basis data lokal aplikasi. Database menggunakan nama `laporan_lapangan.db` dengan tabel `laporan` untuk menyimpan informasi kondisi lapangan.
-
-<!-- Tambahkan screenshot database SQLite di sini -->
+<img width="350" height="778" alt="image" src="https://github.com/user-attachments/assets/18c4cc43-c78d-408d-94d0-6fe514781477" />
+<img width="350" height="778" alt="image" src="https://github.com/user-attachments/assets/5a4231ee-73a4-4574-a68f-ef53839f3e70" />
+<img width="350" height="778" alt="image" src="https://github.com/user-attachments/assets/79c00a19-4656-4d5a-804d-bb6cb587d080" />
 
 ---
 
 ## Kesimpulan
-
 <p align="justify">
 Melalui praktikum Session 9 ini, mahasiswa dapat memahami penerapan konsep CRUD (Create, Read, Update, Delete) menggunakan React Native dan Expo dengan bahasa pemrograman TypeScript. Pembuatan aplikasi Laporan Kondisi Lapangan memberikan pemahaman mengenai proses penambahan, penampilan, perubahan, dan penghapusan data melalui antarmuka aplikasi. Selain itu, praktikum ini juga memberikan pengalaman dalam mengintegrasikan SQLite menggunakan library expo-sqlite sebagai layanan basis data lokal untuk menyimpan dan mengelola informasi laporan.
 </p>
-
 <p align="justify">
 Proyek ini menjadi salah satu bentuk penerapan pengembangan aplikasi mobile yang menggabungkan antarmuka pengguna, pengelolaan data, serta integrasi basis data lokal. Dengan adanya penerapan operasi CRUD dan SQLite, aplikasi Laporan Kondisi Lapangan dapat digunakan untuk mencatat serta memantau kondisi berbagai lokasi secara lebih terstruktur dan efisien tanpa harus bergantung pada koneksi internet.
 </p>
