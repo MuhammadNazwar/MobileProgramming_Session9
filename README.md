@@ -86,7 +86,7 @@ Proses penambahan laporan kondisi lapangan. Pengguna dapat mengisi nama lokasi a
 
 ### B. Read (Menampilkan Data)
 
-Proses pengambilan dan penampilan seluruh data laporan yang telah tersimpan pada database SQLite. Setiap laporan menampilkan nama lokasi, status kondisi, tanggal laporan, serta deskripsi apabila tersedia.
+Proses pengambilan dan penampilan seluruh data laporan yang telah tersimpan pada database SQLite.
 
 <img width="350" height="778" alt="image" src="https://github.com/user-attachments/assets/e8726cd6-a1c4-4293-8096-adfb90ff0276" />
 
