@@ -78,20 +78,17 @@ Dalam aplikasi ini, pengguna dapat menambahkan laporan kondisi lapangan berdasar
 
 ## 7. Dokumentasi dan Demo
 ### A. Create (Menambahkan Data)
-
 Proses penambahan laporan kondisi lapangan. Pengguna dapat mengisi nama lokasi atau titik pantau, memilih status kondisi lapangan, serta menambahkan catatan atau deskripsi sebelum menyimpan laporan.
 
 <img width="350" height="778" alt="image" src="https://github.com/user-attachments/assets/51b742f1-cee3-4fb8-a7a3-02b115d055ea" />
 <img width="350" height="778" alt="image" src="https://github.com/user-attachments/assets/95f69fe6-205d-4532-afda-69b14b5dc6f2" />
 
 ### B. Read (Menampilkan Data)
-
 Proses pengambilan dan penampilan seluruh data laporan yang telah tersimpan pada database SQLite.
 
 <img width="350" height="778" alt="image" src="https://github.com/user-attachments/assets/e8726cd6-a1c4-4293-8096-adfb90ff0276" />
 
 ### C. Update (Mengubah Data)
-
 Proses perubahan informasi laporan yang telah tersimpan. Pengguna dapat memilih laporan yang ingin diubah, memperbarui informasi lokasi, status kondisi, maupun deskripsi, kemudian menyimpan perubahan tersebut.
 
 <img width="350" height="778" alt="image" src="https://github.com/user-attachments/assets/487e981c-5dee-4838-b9a8-52b2d84eaa00" />
@@ -100,7 +97,6 @@ Proses perubahan informasi laporan yang telah tersimpan. Pengguna dapat memilih 
 <img width="350" height="778" alt="image" src="https://github.com/user-attachments/assets/1485e16d-8f97-4c17-9f2d-e60ef8dab617" />
 
 ### D. Delete (Menghapus Data)
-
 Proses penghapusan laporan kondisi lapangan yang sudah tidak diperlukan. Pengguna akan mendapatkan konfirmasi sebelum laporan dihapus dari database SQLite.
 
 <img width="350" height="778" alt="image" src="https://github.com/user-attachments/assets/18c4cc43-c78d-408d-94d0-6fe514781477" />
